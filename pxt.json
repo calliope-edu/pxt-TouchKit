@@ -1,0 +1,22 @@
+{
+    "name": "touchkit",
+    "version": "0.1.0",
+    "description": "Calliope TouchKit: touch pads and sound files from the SD card, over I2C (Grove)",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "touchkit.ts",
+        "_locales/de/touchkit-strings.json",
+        "_locales/de/touchkit-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "blocksprj"
+}
