@@ -21,6 +21,5 @@
     "touchkit.soundFileCount|block": "Anzahl der Sounddateien",
     "touchkit.soundFileName|block": "Name der Sounddatei Nummer $number",
     "touchkit.isConnected|block": "TouchKit ist verbunden",
-    "touchkit.sdCardReady|block": "TouchKit-SD-Karte ist bereit",
-    "touchkit.setAddress|block": "setze TouchKit-I2C-Adresse auf $addr"
+    "touchkit.sdCardReady|block": "TouchKit-SD-Karte ist bereit"
 }

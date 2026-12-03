@@ -64,7 +64,7 @@ touchkit.setVolume(60)
 ```
 
 More blocks (number and names of the files, calibrating the pads, checking
-the connection and the SD card, I2C address) are under **more**.
+the connection and the SD card) are under **more**.
 
 ## I2C protocol
 

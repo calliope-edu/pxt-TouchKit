@@ -68,7 +68,7 @@ namespace touchkit {
     const EVENT_PRESSED = 7710
     const EVENT_RELEASED = 7711
 
-    let address = 0x2A
+    const address = 0x2A
     let started = false
     let touched = 0
     let flags = 0
@@ -341,16 +341,5 @@ namespace touchkit {
         start()
         poll()
         return (flags & 1) != 0
-    }
-
-    /**
-     * Change the I2C address, if the TouchKit firmware uses another one.
-     * @param addr the 7-bit I2C address, eg: 42
-     */
-    //% blockId=touchkit_set_address block="set TouchKit I2C address to $addr"
-    //% addr.defl=42
-    //% group="Settings" weight=10 advanced=true
-    export function setAddress(addr: number) {
-        address = addr
     }
 }

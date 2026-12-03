@@ -19,7 +19,6 @@
     "touchkit.soundFileName": "Der Name der Sounddatei mit dieser Nummer (\"\", wenn es sie nicht gibt).",
     "touchkit.isConnected": "Wahr, wenn das TouchKit am Grove-Anschluss antwortet.",
     "touchkit.sdCardReady": "Wahr, wenn das TouchKit eine lesbare SD-Karte mit .wav-Dateien hat.",
-    "touchkit.setAddress": "Ändert die I2C-Adresse, falls die TouchKit-Firmware eine andere benutzt.",
     "TouchKitPad": "Touch-Pads des Calliope TouchKit.",
     "touchkit.isTouched|param|pad": "das Touch-Pad, 0 bis 11",
     "touchkit.playNumber|param|number": "die Nummer der Sounddatei",
@@ -28,6 +27,5 @@
     "touchkit.stopName|param|name": "der Dateiname",
     "touchkit.isPlaying|param|number": "die Nummer der Sounddatei",
     "touchkit.soundFileName|param|number": "die Nummer der Sounddatei",
-    "touchkit.setPadsPlaySounds|param|on": "an oder aus",
-    "touchkit.setAddress|param|addr": "die 7-Bit-I2C-Adresse"
+    "touchkit.setPadsPlaySounds|param|on": "an oder aus"
 }
